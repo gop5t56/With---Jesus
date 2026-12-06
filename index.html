@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3ede3">
+<title>WITH JESUS | 함께하는 기도</title>
+<style>
+:root{--bg:#f5f0e8;--paper:#fffdf9;--ink:#453b32;--muted:#82776b;--line:#e8dfd3;--brown:#96795c;--brown-dark:#755b43;--soft:#eee4d7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:#f5f0e8ed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1050px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:Georgia,serif;font-size:22px;letter-spacing:2px;font-weight:700;color:var(--brown-dark)}
+nav{display:flex;gap:6px;flex-wrap:wrap}button,.navbtn{border:0;cursor:pointer;font:inherit}
+.navbtn{background:transparent;color:var(--muted);padding:8px 11px;border-radius:999px;font-size:14px}
+.navbtn.active,.navbtn:hover{background:var(--soft);color:var(--brown-dark)}
+main{max-width:1050px;margin:0 auto;padding:28px 20px 70px}
+.hero{min-height:360px;border-radius:28px;padding:clamp(28px,6vw,62px);display:flex;flex-direction:column;justify-content:center;background:linear-gradient(115deg,#eee2d2,#f8f3eb 65%,#e9ddce);position:relative;overflow:hidden}
+.hero:after{content:"✦";position:absolute;right:9%;top:12%;font-size:110px;color:#bda58a;opacity:.18}
+.eyebrow{font-size:12px;letter-spacing:3px;color:var(--brown);font-weight:700}
+h1{font-family:Georgia,"Noto Serif KR",serif;font-size:clamp(34px,6vw,58px);line-height:1.2;margin:15px 0;color:#5d4937;max-width:650px}
+.hero p{color:#75695d;max-width:520px;margin:0 0 24px}
+.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 19px;font-weight:650}
+.primary{background:var(--brown);color:white}.primary:hover{background:var(--brown-dark)}
+.secondary{background:var(--soft);color:var(--brown-dark)}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.section{margin-top:36px}.section-head{margin-bottom:16px}.section h2{font-family:Georgia,"Noto Serif KR",serif;font-size:25px;margin:0 0 5px;color:#5d4937}
+.muted{color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:21px}
+.card .symbol{font-size:24px}.card h3{margin:10px 0 5px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,32px);max-width:720px}
+label{display:block;font-weight:650;font-size:14px;margin:17px 0 7px}
+input,textarea,select{width:100%;border:1px solid #ddd2c4;border-radius:11px;background:#fffefa;padding:12px 13px;font:inherit;color:var(--ink)}
+textarea{min-height:150px;resize:vertical}input:focus,textarea:focus,select:focus{outline:2px solid #c9b398;border-color:transparent}
+.small{font-size:12px;color:var(--muted)}.notice{background:#f3ede4;border-radius:12px;padding:13px 15px;color:#716353;font-size:13px;margin:18px 0}
+.hidden{display:none!important}.page-title{margin:10px 0 5px;font-family:Georgia,"Noto Serif KR",serif;font-size:32px;color:#5d4937}
+.reply-card{border-left:3px solid #b69a79;padding:12px 16px;background:#f8f4ee;border-radius:0 12px 12px 0;margin-top:15px}
+footer{border-top:1px solid var(--line);padding:25px 20px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:720px){.cards{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.hero{min-height:330px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">WITH JESUS</div>
+  <nav aria-label="주 메뉴">
+    <button class="navbtn active" data-page="home">홈</button>
+    <button class="navbtn" data-page="write">기도제목 나누기</button>
+    <button class="navbtn" data-page="my">나의 답변</button>
+    <button class="navbtn" data-page="support">후원하기</button>
+  </nav>
+</div></header>
+<main>
+<section id="home" class="page">
+  <div class="hero">
+    <div class="eyebrow">A PLACE TO PRAY TOGETHER</div>
+    <h1>혼자가 아닌,<br>함께하는 기도.</h1>
+    <p>당신의 이야기를 나눠주세요. 함께 기도하고, 따뜻한 마음과 말씀으로 응답을 전하겠습니다.</p>
+    <div class="actions">
+      <button class="primary" data-go="write">기도제목 나누기</button>
+      <button class="secondary" data-go="my">내 답변 확인하기</button>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-head"><h2>함께 기도하는 공간</h2><div class="muted">작은 기도도 소중히 여기며 정성껏 읽겠습니다.</div></div>
+    <div class="cards">
+      <article class="card"><div class="symbol">🕊️</div><h3>기도제목 나누기</h3><p>마음속 이야기를 안전하게 나눌 수 있어요.</p></article>
+      <article class="card"><div class="symbol">📖</div><h3>말씀과 기도문</h3><p>기도제목에 맞는 격려와 기도문을 전해요.</p></article>
+      <article class="card"><div class="symbol">🤎</div><h3>사역 후원하기</h3><p>이 공간의 운영과 사역을 응원할 수 있어요.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="write" class="page hidden">
+  <div class="section-head"><div class="eyebrow">SHARE YOUR PRAYER</div><h1 class="page-title">기도제목 나누기</h1><div class="muted">편안한 마음으로 나눠주세요. 정성껏 읽고 기도하겠습니다.</div></div>
+  <div class="panel">
+    <form id="prayerForm">
+      <label for="nickname">닉네임 (선택)</label><input id="nickname" maxlength="30" placeholder="익명으로 보내도 괜찮아요">
+      <label for="category">기도 분야</label>
+      <select id="category"><option>일상과 고민</option><option>가정</option><option>학교와 진로</option><option>신앙생활</option><option>관계</option><option>기타</option></select>
+      <label for="prayer">기도제목 <span style="color:#a36b55">*</span></label>
+      <textarea id="prayer" required maxlength="3000" placeholder="함께 기도하고 싶은 내용을 적어주세요."></textarea>
+      <label for="contact">답변 확인용 이메일 (선택)</label><input id="contact" type="email" placeholder="실제 서비스에서는 본인 확인 및 알림에 사용됩니다">
+      <div class="notice">데모 화면입니다. 지금 입력한 내용은 서버로 전송되지 않습니다. 실제 운영 전에는 개인정보 처리 안내와 안전한 로그인·저장 기능을 연결해야 합니다. 다른 사람의 실명, 연락처 등 민감한 정보는 적지 말아 주세요.</div>
+      <button class="primary" type="submit">기도제목 제출 미리보기</button>
+    </form>
+    <div id="formResult" class="notice hidden" role="status"></div>
+  </div>
+</section>
+
+<section id="my" class="page hidden">
+  <div class="eyebrow">MY PRAYER</div><h1 class="page-title">나의 답변</h1>
+  <div class="panel">
+    <p>기도제목을 보낸 뒤, 개인 계정으로 로그인하면 나에게 온 답변을 확인할 수 있는 공간입니다.</p>
+    <div class="notice">현재는 화면 시안입니다. 실제 개인별 답변 기능은 Supabase 인증과 데이터베이스를 연결한 뒤 사용할 수 있습니다.</div>
+    <label for="demoEmail">이메일</label><input id="demoEmail" type="email" placeholder="가입한 이메일">
+    <label for="demoPassword">비밀번호</label><input id="demoPassword" type="password" placeholder="비밀번호">
+    <button class="primary" type="button" id="loginDemo">로그인 화면 미리보기</button>
+    <div id="loginResult" class="reply-card hidden"></div>
+  </div>
+</section>
+
+<section id="support" class="page hidden">
+  <div class="eyebrow">SUPPORT THIS MINISTRY</div><h1 class="page-title">후원하기</h1>
+  <div class="panel">
+    <p>WITH JESUS가 기도와 위로를 나누는 공간으로 지속될 수 있도록 응원해 주세요.</p>
+    <div class="cards" style="grid-template-columns:repeat(2,1fr);margin:20px 0">
+      <div class="card"><div class="symbol">🤎</div><h3>일회성 후원</h3><p>한 번의 마음을 전해요.</p></div>
+      <div class="card"><div class="symbol">🌱</div><h3>정기 후원</h3><p>꾸준한 응원으로 함께해요.</p></div>
+    </div>
+    <div class="notice">결제 기능은 아직 연결되지 않았습니다. 실제 후원을 받기 전에는 운영 주체, 후원금 사용 목적과 회계 공개 방식, 환불 정책을 정하고 보호자·교회 담당자와 상의한 뒤 적절한 결제 서비스를 계약해야 합니다.</div>
+    <button class="primary" type="button" id="supportDemo">후원 안내 미리보기</button>
+    <div id="supportResult" class="reply-card hidden">후원 안내 페이지가 준비되면 안전한 결제 페이지로 연결됩니다.</div>
+  </div>
+</section>
+</main>
+<footer>WITH JESUS · 함께 기도하고, 함께 걸어갑니다.<br>© WITH JESUS · Demo prototype</footer>
+<script>
+const pages=[...document.querySelectorAll('.page')], nav=[...document.querySelectorAll('.navbtn')];
+function showPage(id){pages.forEach(p=>p.classList.toggle('hidden',p.id!==id));nav.forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+nav.forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.go)));
+document.getElementById('prayerForm').addEventListener('submit',e=>{
+ e.preventDefault();const name=document.getElementById('nickname').value.trim()||'익명';
+ const category=document.getElementById('category').value;const prayer=document.getElementById('prayer').value.trim();
+ const result=document.getElementById('formResult');result.textContent=`제출 미리보기: ${name} · ${category} · ${prayer.length}자. 아직 서버로 전송되거나 저장되지 않았어요.`;
+ result.classList.remove('hidden');
+});
+document.getElementById('loginDemo').addEventListener('click',()=>{const r=document.getElementById('loginResult');r.textContent='로그인 기능은 다음 개발 단계에서 안전한 인증 시스템으로 연결할 예정입니다.';r.classList.remove('hidden');});
+document.getElementById('supportDemo').addEventListener('click',()=>document.getElementById('supportResult').classList.remove('hidden'));
+</script>
+</body></html>
